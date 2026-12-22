@@ -1,0 +1,5 @@
+built
+/tmp/steps.sh: line 10:  8393 Killed: 9               xcodebuild test-without-building -project Humanome.xcodeproj -scheme Humanome -destination "platform=iOS Simulator,name=$d" -derivedDataPath $DD $a -parallel-testing-enabled NO -resultBundlePath /tmp/$n.xcresult > /tmp/$n.log 2>&1
+unit exit 137
+Test Case '-[HumanomeTests.HumanomeTests testAMarkingIsFoundAtItsPinAndNotAtItsNeighbours]' passed (0.025 seconds).
+exit 137 in 825 s

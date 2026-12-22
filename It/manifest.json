@@ -1,0 +1,107 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "AB745EAF-2B96-45A4-B78A-33812E7A18AF.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-pro_0_E001A429-1EA0-4988-9E87-826C8D7D4C94.png",
+        "timestamp" : 1797973737.195
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "1B651D0F-15AC-4658-A149-993CDC99A2E6.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-you_0_8E8F8AED-8484-4996-B99E-EA6C90911D9F.png",
+        "timestamp" : 1797973732.38
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "A7612497-119B-4342-9333-0EA2FF02EB9F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-library_0_321D4262-4F32-40D0-9D2E-C8ACE0B911DF.png",
+        "timestamp" : 1797973728.425
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "34DE1F98-D174-422B-91AC-D7E256FFA82A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-verdict_0_EF06E3CC-7EE2-4ACC-9CFC-B1087CA1826B.png",
+        "timestamp" : 1797973713.133
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "F6E06806-6678-41EE-BB06-948CE494953A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-describe_0_5861FA00-29BD-4CE0-A915-4438D6867B47.png",
+        "timestamp" : 1797973710.373
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "4B2D0A29-E19C-404E-82E2-8FB390B0401A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-levels_0_136681AC-2BDD-47AA-B989-94AA718AE98E.png",
+        "timestamp" : 1797973701.499
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "791F8596-34B4-4178-9B26-5F096330EE27.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-practice_0_AF9903D9-7977-460C-BF0A-643801B38D4A.png",
+        "timestamp" : 1797973696.439
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "9FC2EBBE-9D1A-4876-B1FB-8A22B34986CA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-layers_0_94FEA5E3-A087-42B7-AF18-CD9A1FBC9C90.png",
+        "timestamp" : 1797973680.348
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "D0971835-0D51-4349-8B06-0C4AFFC45842.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-part_0_72B74F1C-514E-4C8E-88E2-45553A9E97D1.png",
+        "timestamp" : 1797973677.725
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "34C91043-C139-45AB-8EE1-D9D54C136B89.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-search_0_F0A7E748-F044-4D3A-B55E-31462E95C52F.png",
+        "timestamp" : 1797973668.945
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5BE88E82-DDE6-4997-8300-42700B0FD914",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "5BD890F0-514F-4F58-B2BF-839EC7AA523C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "it-body_0_0C8818FE-93EA-41C0-B051-CF4F4F1137D9.png",
+        "timestamp" : 1797973662.25
+      }
+    ],
+    "testIdentifier" : "LanguageTests/testIt()",
+    "testIdentifierURL" : "test://com.apple.xcode/Humanome/HumanomeUITests/LanguageTests/testIt"
+  }
+]

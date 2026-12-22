@@ -1,0 +1,14 @@
+2350 ./AppIcon60x60@2x.png
+2772 ./AppIcon76x76@2x~ipad.png
+60424 ./Assets.car
+3043477 ./Data/atlas.json
+1248168 ./Humanome
+1518 ./Info.plist
+13284220 ./Models/cardiovascular.hmn
+14952760 ./Models/muscular.hmn
+19512640 ./Models/nervous.hmn
+3442504 ./Models/organs.hmn
+5368416 ./Models/skeleton.hmn
+1733248 ./Models/skin.hmn
+8 ./PkgInfo
+1653 ./PrivacyInfo.xcprivacy

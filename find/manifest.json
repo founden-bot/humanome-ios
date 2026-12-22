@@ -1,0 +1,26 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "841ABD24-B6C9-421B-A1DA-AF75DFD7C874",
+        "deviceName" : "iPad Pro 13-inch (M5)",
+        "exportedFileName" : "BF860A65-00EF-4684-9B6D-2DB0087AC807.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "12-find-it_0_AC2FEA61-7DF5-4C46-B2CA-F1A1E42C799D.png",
+        "timestamp" : 1797948468.668
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "841ABD24-B6C9-421B-A1DA-AF75DFD7C874",
+        "deviceName" : "iPad Pro 13-inch (M5)",
+        "exportedFileName" : "F9E2713A-928E-4C1E-838C-0A01A6F07036.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "11-asked_0_3D39A6DD-C3EC-4F1C-9177-A6905E01BC6F.png",
+        "timestamp" : 1797948463.538
+      }
+    ],
+    "testIdentifier" : "StoreTests/test5FindIt()",
+    "testIdentifierURL" : "test://com.apple.xcode/Humanome/HumanomeUITests/StoreTests/test5FindIt"
+  }
+]

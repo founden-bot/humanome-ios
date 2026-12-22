@@ -1,0 +1,22 @@
+total 81568
+drwxr-xr-x   7 runner  wheel       224 Dec 22 14:06 .
+drwxrwxrwt  17 root    wheel       544 Dec 22 14:06 ..
+-rw-r--r--   1 runner  wheel       364 Dec 22 14:06 files.txt
+-rw-r--r--   1 runner  wheel  41694082 Dec 22 14:06 Humanome.ipa
+-rw-r--r--   1 runner  wheel      1868 Dec 22 14:06 info.txt
+-rw-r--r--   1 runner  wheel         0 Dec 22 14:05 steps.log
+-rw-r--r--   1 runner  wheel       145 Dec 22 14:06 warnings.txt
+archived after 66 s
+built in 77 s
+find exit 0 after 138 s
+objc[11881]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10b070310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10b0a4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Case '-[HumanomeUITests.StoreTests test5FindIt]' passed (37.745 seconds).
+store exit 0 after 293 s
+objc[15349]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107afc310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x107ba4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Case '-[HumanomeUITests.StoreTests test1Body]' passed (19.757 seconds).
+Test Case '-[HumanomeUITests.StoreTests test2Tutor]' passed (25.307 seconds).
+Test Case '-[HumanomeUITests.StoreTests test3Muscles]' passed (14.924 seconds).
+Test Case '-[HumanomeUITests.StoreTests test4NameIt]' passed (28.355 seconds).
+Test Case '-[HumanomeUITests.StoreTests test6Nerves]' passed (15.454 seconds).
+Test Case '-[HumanomeUITests.StoreTests test7Part]' passed (26.998 seconds).
+exit 0 in 303 s

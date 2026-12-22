@@ -1,0 +1,11 @@
+built in 278 s
+store exit 0 after 654 s
+objc[7674]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1063e0310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106488398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Case '-[HumanomeUITests.StoreTests test1Body]' passed (29.413 seconds).
+Test Case '-[HumanomeUITests.StoreTests test2Tutor]' passed (32.450 seconds).
+Test Case '-[HumanomeUITests.StoreTests test3Muscles]' passed (33.985 seconds).
+Test Case '-[HumanomeUITests.StoreTests test4NameIt]' passed (66.213 seconds).
+Test Case '-[HumanomeUITests.StoreTests test5FindIt]' passed (40.922 seconds).
+Test Case '-[HumanomeUITests.StoreTests test6Nerves]' passed (17.427 seconds).
+Test Case '-[HumanomeUITests.StoreTests test7Part]' passed (30.232 seconds).
+exit 0 in 664 s

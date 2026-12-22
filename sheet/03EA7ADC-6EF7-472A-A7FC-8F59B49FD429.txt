@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Application 'com.apple.springboard'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate 'label ==[c] "Subscribe" OR label ==[c] "Confirm" OR label ==[c] "Purchase"'
+      ↪︎Find: First Match

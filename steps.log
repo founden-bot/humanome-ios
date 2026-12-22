@@ -1,0 +1,13 @@
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+iOS 26.4 (26.4.1 - 23E254a) - com.apple.CoreSimulator.SimRuntime.iOS-26-4
+iOS 26.5 (26.5 - 23F77) - com.apple.CoreSimulator.SimRuntime.iOS-26-5
+buying on iPhone_17_Pro_Max, iOS 26.2
+built in 525 s
+sheet exit 65 after 952 s
+<unknown>:0: error: -[HumanomeUITests.ScreensTests test9ProOnTheSheet] : Failed to get matching snapshots: Timed out while evaluating UI query.
+Test Case '-[HumanomeUITests.ScreensTests test9ProOnTheSheet]' failed (193.165 seconds).
+pro exit 0 after 1063 s
+Test Case '-[HumanomeUITests.ScreensTests test7ProAndYou]' passed (63.899 seconds).
+buying exit 65 after 1163 s
+Test Case '-[HumanomeTests.HumanomeTests testBuyingProOpensIt]' failed (4.881 seconds).
+Tests/HumanomeTests.swift:140: error: -[HumanomeTests.HumanomeTests testBuyingProOpensIt] : XCTAssertFalse failed

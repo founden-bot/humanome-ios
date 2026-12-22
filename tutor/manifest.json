@@ -1,0 +1,17 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8394D623-6A43-46BE-994E-ACD52924AA35",
+        "deviceName" : "Buyer",
+        "exportedFileName" : "5B80BE6A-B5D3-42CA-B327-7C193148AC8B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "06-tutor_0_3DF9BE27-027D-41DB-BA85-DA1F856FD38E.png",
+        "timestamp" : 1797949137.005
+      }
+    ],
+    "testIdentifier" : "ScreensTests/test2Tutor()",
+    "testIdentifierURL" : "test://com.apple.xcode/Humanome/HumanomeUITests/ScreensTests/test2Tutor"
+  }
+]

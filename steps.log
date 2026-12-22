@@ -1,0 +1,25 @@
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+iOS 26.4 (26.4.1 - 23E254a) - com.apple.CoreSimulator.SimRuntime.iOS-26-4
+iOS 26.5 (26.5 - 23F77) - com.apple.CoreSimulator.SimRuntime.iOS-26-5
+buying on iPhone_17_Pro_Max, iOS 26.2
+built in 174 s
+pro exit 0 after 492 s
+Test Case '-[HumanomeUITests.ScreensTests test7ProAndYou]' passed (136.681 seconds).
+buying exit 0 after 586 s
+Test Case '-[HumanomeTests.HumanomeTests testBuyingProOpensIt]' passed (11.118 seconds).
+sheet exit 0 after 696 s
+Test Case '-[HumanomeUITests.ScreensTests test9ProOnTheSheet]' passed (60.110 seconds).
+tutor exit 0 after 805 s
+Test Case '-[HumanomeUITests.ScreensTests test2Tutor]' passed (52.664 seconds).
+find exit 0 after 936 s
+Test Case '-[HumanomeUITests.ScreensTests test4FindIt]' passed (62.073 seconds).
+library exit 0 after 1041 s
+Test Case '-[HumanomeUITests.ScreensTests test8Library]' passed (63.545 seconds).
+unit exit 0 after 1130 s
+Test Case '-[HumanomeTests.HumanomeTests testAMarkingIsFoundAtItsPinAndNotAtItsNeighbours]' passed (0.011 seconds).
+Test Case '-[HumanomeTests.HumanomeTests testEveryConditionLightsSomething]' passed (0.001 seconds).
+Test Case '-[HumanomeTests.HumanomeTests testEveryPartIsDrawnAndEveryDrawnPartIsNamed]' passed (0.699 seconds).
+Test Case '-[HumanomeTests.HumanomeTests testEveryQuizAsksFairQuestions]' passed (1.309 seconds).
+Test Case '-[HumanomeTests.HumanomeTests testSearchFindsPartsByFormalAndEverydayNames]' passed (0.018 seconds).
+Test Case '-[HumanomeTests.HumanomeTests testTheStudyLogCountsDaysAndMisses]' passed (0.024 seconds).
+exit 0 in 1143 s

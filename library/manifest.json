@@ -1,0 +1,35 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8394D623-6A43-46BE-994E-ACD52924AA35",
+        "deviceName" : "Buyer",
+        "exportedFileName" : "29B57AB0-6437-484E-850D-97A3DBFB525B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "21-on-the-body_0_EAA35A0B-0AB5-44DA-A8BF-939320E6F195.png",
+        "timestamp" : 1797949371.77
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8394D623-6A43-46BE-994E-ACD52924AA35",
+        "deviceName" : "Buyer",
+        "exportedFileName" : "3D2605E2-A0BD-4DE8-84DA-0C07DB9FAB89.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "20-condition_0_808ED779-1F49-414A-B7A7-C5EBDE5A0DE5.png",
+        "timestamp" : 1797949365.027
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8394D623-6A43-46BE-994E-ACD52924AA35",
+        "deviceName" : "Buyer",
+        "exportedFileName" : "F45E1102-5A6A-45E0-974E-3EE50682DDE9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "19-library_0_F8F8DD46-8140-4BA2-B9CA-8E35A478C094.png",
+        "timestamp" : 1797949342.699
+      }
+    ],
+    "testIdentifier" : "ScreensTests/test8Library()",
+    "testIdentifierURL" : "test://com.apple.xcode/Humanome/HumanomeUITests/ScreensTests/test8Library"
+  }
+]

@@ -1,0 +1,10 @@
+total 88440
+drwxr-xr-x   7 runner  wheel       224 Dec 22 22:35 .
+drwxrwxrwt  11 root    wheel       352 Dec 22 22:35 ..
+-rw-r--r--   1 runner  wheel       532 Dec 22 22:35 files.txt
+-rw-r--r--   1 runner  wheel  44465624 Dec 22 22:35 Humanome.ipa
+-rw-r--r--   1 runner  wheel      2004 Dec 22 22:35 info.txt
+-rw-r--r--   1 runner  wheel         0 Dec 22 22:34 steps.log
+-rw-r--r--   1 runner  wheel       144 Dec 22 22:35 warnings.txt
+archived after 53 s
+exit 0 in 53 s

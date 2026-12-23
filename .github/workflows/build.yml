@@ -1,0 +1,77 @@
+name: build
+on:
+
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: build, cancel-in-progress: true }
+env: { XCODEGEN: 2.49.1 }
+jobs:
+  archive:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          curl -sL https://github.com/yonaskolb/XcodeGen/releases/download/$XCODEGEN/xcodegen.zip -o /tmp/x.zip && unzip -q /tmp/x.zip -d /tmp/x
+          /tmp/x/xcodegen/bin/xcodegen generate --quiet && xcodebuild -version
+      - name: Archive for the App Store
+        run: |
+          mkdir -p out && set -o pipefail
+          xcodebuild archive -project Humanome.xcodeproj -scheme Humanome -configuration Release -destination 'generic/platform=iOS' \
+            -archivePath build/Humanome.xcarchive CURRENT_PROJECT_VERSION=${{ github.run_number }} CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO > out/archive.log 2>&1 || { grep -E "error|warning: var" out/archive.log | sort -u | head -80; exit 1; }
+          mkdir -p Payload && cp -R build/Humanome.xcarchive/Products/Applications/Humanome.app Payload/
+          zip -qry out/Humanome.ipa Payload && ls -la out
+          plutil -p Payload/Humanome.app/Info.plist > out/info.txt
+          grep -E "warning:" out/archive.log | sort -u | head -40 > out/warnings.txt || true
+      - if: always()
+        run: grep -E "error" out/archive.log | sort -u | head -80 > out/archive-errors.txt || true
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with: { name: archive, path: out }
+  test:
+    # A build that doesn't compile takes no more of the shared runners.
+    needs: archive
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: iphone-a, device: iPhone 17 Pro Max, only: "HumanomeTests HumanomeUITests/ScreensTests/test1BodySearchAndPart HumanomeUITests/ScreensTests/test2Tutor HumanomeUITests/ScreensTests/test3Quiz" }
+          - { name: iphone-b, device: iPhone 17 Pro Max, only: "HumanomeUITests/ScreensTests/test4FindIt HumanomeUITests/ScreensTests/test5Muscles HumanomeUITests/ScreensTests/test6NervesDark HumanomeUITests/ScreensTests/test7ProAndYou HumanomeUITests/ScreensTests/test8Library" }
+          - { name: ipad, device: iPad Pro 13-inch (M5), only: "HumanomeUITests" }
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          curl -sL https://github.com/yonaskolb/XcodeGen/releases/download/$XCODEGEN/xcodegen.zip -o /tmp/x.zip && unzip -q /tmp/x.zip -d /tmp/x
+          /tmp/x/xcodegen/bin/xcodegen generate --quiet
+      - name: Start the simulator
+        run: |
+          xcrun simctl boot "${{ matrix.device }}" || true
+          (xcrun simctl bootstatus "${{ matrix.device }}" -b; xcrun simctl status_bar "${{ matrix.device }}" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3) > /dev/null 2>&1 &
+      - name: Test
+        run: |
+          mkdir -p out && set -o pipefail
+          ARGS=""; for t in ${{ matrix.only }}; do ARGS="$ARGS -only-testing:$t"; done
+          xcodebuild test -project Humanome.xcodeproj -scheme Humanome -destination "platform=iOS Simulator,name=${{ matrix.device }}" $ARGS \
+            -parallel-testing-enabled NO -resultBundlePath out/r.xcresult CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- > out/test.log 2>&1 || { grep -E "error|failed|Fatal|crash" out/test.log | sort -u | head -80; exit 1; }
+      - if: always()
+        run: |
+          xcrun xcresulttool export attachments --path out/r.xcresult --output-path out/shots || true
+          grep -E "error:|Test Case.*(passed|failed)|Fatal|crash" out/test.log | sort -u | head -120 > out/summary.txt || true
+          rm -rf out/r.xcresult
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with: { name: "${{ matrix.name }}", path: out }
+  results:
+    needs: [archive, test]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { path: r }
+      - run: |
+          cd r && find . -name "*.log" -size +20M -delete; ls -laR | head -120
+          git init -q -b results && git config user.name build && git config user.email build@users.noreply.github.com
+          git add -A && git commit -qm "Run ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" results

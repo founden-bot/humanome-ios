@@ -1,0 +1,24 @@
+name: session
+on:
+  workflow_dispatch:
+    inputs:
+      image: { type: string, default: macos-latest }
+      lane: { type: string, default: phone }
+run-name: "session ${{ inputs.lane }}"
+permissions: { contents: write }
+concurrency: { group: "session-${{ inputs.lane }}", cancel-in-progress: true }
+env: { XCODEGEN: 2.49.1 }
+jobs:
+  session:
+    runs-on: "${{ inputs.image }}"
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          curl -sL https://github.com/yonaskolb/XcodeGen/releases/download/$XCODEGEN/xcodegen.zip -o /tmp/x.zip && unzip -q /tmp/x.zip -d /tmp/x
+      - name: Use the newest Xcode 26
+        run: |
+          ls -d /Applications/Xcode*.app; X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | grep -v -i beta | sort -V | tail -1); [ -n "$X" ] && sudo xcode-select -s "$X"; xcodebuild -version; xcrun simctl list devices available | grep -E "Pro Max|13-inch"
+      - name: Build each push until none comes for ten minutes
+        run: sh tools/session.sh
+        env: { GH_TOKEN: "${{ github.token }}", LANE: "${{ inputs.lane }}" }

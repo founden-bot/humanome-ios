@@ -2,7 +2,8 @@
 # What the next build does, by LANE: phone and phone2 share the iPhone's tests (phone2 buys Pro too, as buy does), pad
 # runs the iPad's. phoneshots and padshots take the store's pictures in English, wordshots and padwordshots in every
 # other language. words goes through the app in every language and takes those pictures too; words-De-Es-Pt does it in
-# those languages alone, so two Macs share the work (words-De-Es-Pt words-Fr-It-Nl). buy buys Pro on an older iOS
+# those languages alone, so two Macs share the work (words-De-Es-Pt words-Fr-It-Nl). A file tools/languages (De Es Pt)
+# pushed while such a Mac is here has it do those next; take the file away after. buy buys Pro on an older iOS
 # (test purchases never end on the iOS 26.5 simulator: developer.apple.com/forums/thread/826971). ship archives the app
 # for the App Store. OUT is the folder that comes back.
 OUT="$1"; DD=/tmp/dd; PHONE="iPhone 17 Pro Max"; PAD="iPad Pro 13-inch (M5)"; LANE="${LANE:-phone}"
@@ -58,7 +59,7 @@ pictures() { xcrun simctl uninstall "$D" co.humanome.app 2>/dev/null; run store-
 T=HumanomeUITests/ScreensTests
 case "$LANE" in
   phone) run store HumanomeUITests/StoreTests; run ask $T/testOnAsk HumanomeTests/HumanomeTests/testTheExternalGenitalsAreDrawnOnlyWhenAskedFor; run body $T/test1BodySearchAndPart $T/test3Quiz;;
-  words|words-*) L="De Es Pt Fr It Nl"; [ "$LANE" = words ] || L=$(echo "${LANE#words-}" | tr - ' ')
+  words|words-*) L="De Es Pt Fr It Nl"; [ "$LANE" = words ] || L=$(echo "${LANE#words-}" | tr - ' '); [ -s tools/languages ] && L=$(cat tools/languages)
     run unit HumanomeTests/HumanomeTests/testEveryLanguageIsWhole; for l in $L; do pictures $l; done; for l in $L; do run $l HumanomeUITests/LanguageTests/test$l; done;;
   phoneshots) run store HumanomeUITests/StoreTests;;
   wordshots|padwordshots) for l in De Es Pt Fr It Nl; do pictures $l; done;;
